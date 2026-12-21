@@ -14,7 +14,7 @@ application {
 }
 
 dependencies {
-    implementation("net.dv8tion:JDA:6.7.0") {
+    implementation("net.dv8tion:JDA:6.8.0") {
         //audio stuff
         exclude(module = "opus-java")
         exclude(module = "tink")
